@@ -1,0 +1,12 @@
+<Window
+    x:Class="AzureDevOpsBoardsApp.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Azure DevOps Boards Manager"
+    MinWidth="1200"
+    MinHeight="800">
+    
+    <Grid>
+        <ContentFrame x:Name="MainContentFrame" />
+    </Grid>
+</Window>
